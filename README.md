@@ -25,6 +25,6 @@ How to start the mod:
 
  ________________________________________________________________________________________________
 
-I am deeply grateful for Kolsavdur allowing me to create this version of the last dragon, or in this case a runner. Have a great time!
+I am deeply grateful for Kolsavdür allowing me to create this version of the last dragon, or in this case a runner. Have a great time!
 ~Dragon_Honza
 
